@@ -163,6 +163,19 @@ onBeforeUnmount(() => { hideHint(); query?.removeEventListener('change', update)
   max-width: 100%;
   margin-left: auto;
 }
-.ds-top-sticky-bar__hint { position: absolute; top: calc(100% + 4px); left: 50%; transform: translateX(-50%); width: max-content; max-width: min(288px, calc(100vw - 32px)); z-index: 20; }
-.ds-top-sticky-bar__hint :deep(.ds-tooltip__body) { box-sizing: border-box; max-width: 100%; white-space: normal; text-align: center; }
+.ds-top-sticky-bar__menu > :deep(.ds-top-sticky-bar__hint) {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: min(288px, calc(100vw - 32px));
+  z-index: 20;
+}
+.ds-top-sticky-bar__menu > :deep(.ds-top-sticky-bar__hint .ds-tooltip__body) {
+  box-sizing: border-box;
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}
 </style>
